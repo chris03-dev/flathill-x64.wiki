@@ -1,11 +1,12 @@
-### Overview
-- About
-- License
+### Updates
+- Plans
+- Features
+- Bugs
 
 ### Software How-to
 - Prepare and use flathill
 - Build flathill
-- Code on flathill
+- Code using flathill
     - Hello World
     - Arithmetic
 
