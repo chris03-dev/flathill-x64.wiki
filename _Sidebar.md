@@ -1,6 +1,6 @@
 ### Overview
 - About
 ### Source Code Help
-- About "compile-<platform>.*"
-- About "flat.cpp"
-- About "linemod.cpp"
+- About " compile-[win/nix].* "
+- About " flat.cpp "
+- About " linemod.cpp "
