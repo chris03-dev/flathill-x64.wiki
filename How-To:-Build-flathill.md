@@ -1,0 +1,19 @@
+## Requirements
+- A C++ compiler compatible with the C++11 standard.
+
+## Steps
+1. Download the source code [directly](https://github.com/chris03-dev/flathill-x64/archive/master.zip), or in the [releases](https://github.com/chris03-dev/flathill-x64/releases/) provided.
+2. Navigate to the directory where the downloaded zip or tar.gz file is located.
+3. Navigate to the directory you prefer the source code to be located, then unzip the file contents. Your preferred directory for this instance, will be called `/dev/`. A folder `/dev/flat-<version>/` will appear.
+4. Navigate to `/dev/flat-<version>/`.
+5. Create a directory called `/bin`, as in `/dev/flat-<version>/bin/`. There, the resulting binary format will be made.
+6. Navigate to `/dev/flat-<version>/src/` There, you will find the build scripts.
+7. Run the build script depending on the operating system installed.
+    - If running in a text-based interface:
+        - Windows: Run the command `win-compile.bat`.
+        - Linux:   Run the command `bash nix-compile.sh`.
+    - If running in GUI:
+        - Windows: Double click the file `win-compile.bat`.
+        - Linux:   Double click the file `nix-compile.sh`.
+
+Now, you may retrieve the binary format from `/dev/flat-<version>/bin/`.
