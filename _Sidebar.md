@@ -4,8 +4,8 @@
 - [Developer Logs](https://github.com/chris03-dev/flathill-x64/wiki/Developer-Logs)
 
 ### Software How-to
-- Install and use flathill
 - Build flathill
+- Setup and use flathill
 - Code using flathill
     - Hello World
     - Arithmetic
