@@ -1,6 +1,7 @@
-### Updates
+### flathill Info
 - Feature Plans
 - Version history
+- Developer log
 
 ### Software How-to
 - Prepare and use flathill
