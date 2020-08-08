@@ -4,7 +4,7 @@
 - [Developer Logs](https://github.com/chris03-dev/flathill-x64/wiki/Developer-Logs)
 
 ### Software How-to
-- Build flathill
+- [Build flathill](https://github.com/chris03-dev/flathill-x64/wiki/How-To:-Build-flathill)
 - Setup and use flathill
 - Code using flathill
     - Hello World
