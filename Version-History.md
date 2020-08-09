@@ -1,3 +1,33 @@
+The entire collection of improvements and code changes since flathill's first release on GitHub.
+
+## v0.2.0-alpha
+### Features
+- `linemod.cpp`:  Added parentheses support for arithmetic parsing in `lexereq`
+    - Use in assembly:
+        - In lvalue: Store result in `ax` register, before recursion
+        - In rvalue: Push 'ax' register and store result in `bx` register, before recursion
+    - Uses `rax` and `rbx` registers after end of recursion in such scenarios, without exception
+
+### Minor improvements
+- In `flat.cpp`:
+    - Removed automatic insertion of `section '.data'`/`segment writeable`, and global variables in the Windows binary (the insertion was a temporary fix to an error about `section '.data' ...` requiring such variables in assembly targeting PE64; Now, `section '.data'`/`segment writeable` is only inserted when global variables exist)
+    - Arithmetic parsing now requires function scope
+    - Repurposed scopelv as counter that determines if scope is global or stack
+    - Placed source code for reserved keyword where it should have been
+- In `linemod.cpp`:
+    - Replaced extended single-line comment to multi-line comment to prevent warning upon build
+    - Optimized lvalue and rvalue operations in arithmetic parsing
+    - Added `const` and `&` (i.e. no-copy) optimization for compilerdata parameter in `lexereq` function
+- In scripts:
+    - Changed name of compile scripts (i.e. `compile-nix.sh` --> `nix-compile.sh`, `compile-win.bat` --> `win-compile.bat`)
+    - `nix-compile.sh`: Changed newline from `CR LF` to `LF`, so the script now works on bash (tested on WSL Debian)
+    - `win-compile.bat`: Turned off echo, and removed `flat.exe` run command for `win-compile.bat`
+    - `nix-compile.sh`: Binary now outputs with `.elf` extension
+
+### Bug fixes
+- `flat.cpp`: Global variables are no longer assigned as bytes regardless of variable size declaration
+- `linemod.cpp`: `reg_ax` variable no longer assigns bx registers when first token (in a multi-token equation) is a number in arithmetic parsing
+
 ## v0.1.2-alpha
 This is one of the 2 initial binary releases for "flathill", despite the patch numbers indicating otherwise.
 ### Features
