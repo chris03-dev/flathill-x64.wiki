@@ -5,7 +5,7 @@
 
 ### Software How-to
 - [Build flathill](https://github.com/chris03-dev/flathill-x64/wiki/How-To:-Build-flathill)
-- Setup and use flathill
+- [Setup and use flathill](https://github.com/chris03-dev/flathill-x64/wiki/How-To:-Setup-and-use-flathill)
 - Code using flathill
     - Hello World
     - Arithmetic
