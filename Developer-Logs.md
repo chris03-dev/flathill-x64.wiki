@@ -1,3 +1,14 @@
+## August 9, 2020
+v0.2.0-alpha has just been released.
+
+Parentheses support in arithmetic parsing was supposed to be the only goal for the release of this version. But it turned out that a lot of changes have been made accompanying it.
+
+Implementing that feature was rather difficult, and the related code felt unstable until it actually works. It also doesn't help that the implementation HAS to be integrated with other unrelated code, instead of being provided its own section. But thanks to the difficulty of trying to figure out how to make the implementation work, and the amount of time debugging the assembly output, issues and potentials for improvement have been discovered in other parts of the source code, sometimes completely unrelated to my goal. This release is the culmination of the phenomenon, and I've been proud to show it.
+
+*v0.2.0-alpha exists* 
+
+And now, I just discovered `g++ -s`. I'm not sure I regret making a whole release out of this, though.
+
 ## August 7, 2020
 
 v0.1.2-alpha has just been released.
