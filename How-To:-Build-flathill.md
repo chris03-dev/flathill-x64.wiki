@@ -1,4 +1,5 @@
 ## Requirements
+- An x86-64 computer, running Windows or Linux
 - A C++ compiler compatible with the C++11 standard.
 
 ## Steps
