@@ -1,5 +1,19 @@
 The entire collection of improvements and code changes since flathill's first release on GitHub.
 
+All source code until `v0.2.1-alpha` are licensed under the BSD 2-Clause Patent license.
+
+All source code since `v0.2.2-alpha` will be under the Universal Public License, version 1.0.
+
+---
+
+## v0.2.1-alpha
+A single command makes a world of difference when it comes to binary sizes. Thank you, `g++ -s`.
+
+### "Minor" improvements:
+- Significantly reduced executable sizes due to the use of `-s`.
+    - Windows: 136 KB --> 65 KB
+    - Linux: 52 KB --> 43 KB
+
 ## v0.2.0-alpha
 ### Features
 - `linemod.cpp`:  Added parentheses support for arithmetic parsing in `lexereq`
