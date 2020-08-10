@@ -1,13 +1,18 @@
+## August 10, 2020
+The license used in the prior source code was word-for-word the same software license used by Facebook for their React software. The same license that infamously got Facebook on trouble due to abuse of the contributors' patents. It has since been listed under "Category X" in the ASF 3rd Party License Policy, meaning the previous license made "flathill" incompatible with the Apache 2.0 license.
+
+Fortunately, if you're reading this, the source code of the current repository is now under the Universal Public License, version 1.0. It has the same copyright and patent grants to use the software, and it is approved as a "Category A" license under ASF 3rd Party License Policy.
+
 ## August 9, 2020
 v0.2.0-alpha has just been released.
 
 Parentheses support in arithmetic parsing was supposed to be the only goal for the release of this version. But it turned out that a lot of changes have been made accompanying it.
 
-Implementing that feature was rather difficult, and the related code felt unstable until it actually works. It also doesn't help that the implementation HAS to be integrated with other unrelated code, instead of being provided its own section. But thanks to the difficulty of trying to figure out how to make the implementation work, and the amount of time debugging the assembly output, issues and potentials for improvement have been discovered in other parts of the source code, sometimes completely unrelated to my goal. This release is the culmination of the phenomenon, and I've been proud to show it.
+Implementing that feature was rather difficult, and the related code felt unstable until it actually works. It also doesn't help that the implementation HAS to be integrated with other unrelated code, instead of being provided its own section. But thanks to the difficulty of trying to figure out how to make the implementation work, and the amount of time debugging the assembly output, issues and potentials for improvement have been discovered in other parts of the source code, sometimes completely unrelated to my goal. This release is the culmination of the phenomenon, and I've been satisfied with the result--
 
-*v0.2.0-alpha exists* 
+*v0.2.1-alpha exists* 
 
-And now, I just discovered `g++ -s`. I'm not sure I regret making a whole release out of this, though.
+And now, I just discovered `g++ -s`. I'm still not sure if I regret making a whole release out of this.
 
 ## August 7, 2020
 
