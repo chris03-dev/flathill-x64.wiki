@@ -19,7 +19,7 @@ A single command makes a world of difference when it comes to binary sizes. Than
 - `linemod.cpp`:  Added parentheses support for arithmetic parsing in `lexereq`
     - Use in assembly:
         - In lvalue: Store result in `ax` register, before recursion
-        - In rvalue: Push 'ax' register and store result in `bx` register, before recursion
+        - In rvalue: Push `ax` register and store result in `bx` register, before recursion
     - Uses `rax` and `rbx` registers after end of recursion in such scenarios, without exception
 
 ### Minor improvements
