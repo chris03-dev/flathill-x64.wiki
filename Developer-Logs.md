@@ -1,7 +1,7 @@
 ## August 10, 2020
 The license used in the prior source code was word-for-word the same software license used by Facebook for their React software; the same license that infamously got Facebook under fire due to abuse of its contributors' patents. It has since been listed under "Category X" in the ASF 3rd Party License Policy, meaning the previous license made "flathill" incompatible with the Apache 2.0 license.
 
-Fortunately, the current repository is now under the Universal Public License, version 1.0. It provides the same copyright and patent grants to use and modify the software, and it is listed under "Category A" in the ASF 3rd Party License Policy. It is now recommended to acquire the source code directly from the repository, and releases starting from `v0.3.0-alpha`.
+Fortunately, the current repository is now under the Universal Permissive License, version 1.0. It provides the same copyright and patent grants to use and modify the software, and it is listed under "Category A" in the ASF 3rd Party License Policy. It is now recommended to acquire the source code directly from the repository, and releases starting from `v0.3.0-alpha`.
 
 ## August 9, 2020
 v0.2.0-alpha has just been released.
