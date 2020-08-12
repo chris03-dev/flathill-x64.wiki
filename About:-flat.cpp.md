@@ -11,8 +11,3 @@ In a nutshell, the code performs the following operations:
 4. Call the assembler to convert the output file to an executable binary.
 
 Each operation will be explained in detail below...
-
-## Get the contents of an input file
-## Parse the contents to assembly code (in Intel syntax) in string streams.
-## Insert the string streams, in order, to an assembly output file.
-## Call the assembler to convert the output file to an executable binary.
