@@ -5,6 +5,29 @@ All source code until `v0.2.1-alpha` are licensed under the BSD 2-Clause Patent 
 All source code since `v0.2.2-alpha` will be under the Universal Permissive License, version 1.0.
 
 ---
+## v0.3.0-alpha
+Added support for functions, parameters, return value, pointer types, referencing, dereferencing, bitwise operators
+
+### Features
+- `linemod.cpp`/`flat.cpp:` pointer types (i.e. `ptr8`, `ptr16`, `ptr32`, `ptr64`) now supported; use it for storing memory addresses
+- `linemod.cpp`/`flat.cpp`: Referencing and dereferencing tokens supported in arithmetic parsing (dereferencing requires pointer typed variable)
+- `linemod.cpp`: function call in arithmetic parsing is now supported
+- `flat.cpp`: function call without lvalue is also supported
+**NOTE: Function calls with more than 4 parameters are NOT RECOMMENDED due to lack of code implementation involving proper use of push-based parameters.**
+- `flat.cpp`: Return value of function supported
+- `linemod.cpp`: Added bitwise and `&`, or `|`, not `!`, xor `%` operators
+- `.desktop`: new file for Linux desktop entry
+
+### Improvements
+- `linemod.cpp`: Simplified conditional statements in `lexer`
+- `linemod.cpp`: Specified size of assembly arithmetic output in `lexereq`
+- `linemod.cpp`: `xor rax, rax` removed from automatic inseration in start of `lexereq`; see below for solution
+- `flat.cpp`: `xor rax, rax` inserted in start of arithmetic parsing before `lexereq` call
+- `win-compile.bat`: added -Wall to script
+- `nix-compile.sh`: added -Wall to script
+
+### Bugfixes
+- `linemod.cpp`: `isnumeric` function now correctly identifies hexadecimal and binary numbers
 
 ## v0.2.1-alpha
 A single command makes a world of difference when it comes to binary sizes. Thank you, `g++ -s`.
