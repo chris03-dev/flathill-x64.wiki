@@ -4,7 +4,6 @@ All source code until `v0.2.1-alpha` are licensed under the BSD 2-Clause Patent 
 
 All source code since `v0.2.2-alpha` will be under the Universal Permissive License, version 1.0.
 
----
 ## v0.3.0-alpha
 Added support for functions, parameters, return value, pointer types, referencing, dereferencing, bitwise operators
 
