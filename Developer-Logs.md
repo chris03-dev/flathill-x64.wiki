@@ -1,3 +1,9 @@
+## August 20, 2020
+v0.3.0-alpha has just been released. (Yes, I was a bit late to announce)
+
+This version includes support for functions, pointers (`ptr8`, `ptr16`, `ptr32`, `ptr64`), referencing (`@var`), dereferencing (`$var`), bitwise operators (`|`, `&`, `!`, `\`) in arithmetic parsing, and some more error checking (`-Wall`) on both Windows and *nix scripts when building the compiler's binary format. `isnumeric` function now properly identifies hex values as valid numbers.
+
+
 ## August 10, 2020
 The license used in the prior source code was word-for-word the same software license used by Facebook for their React software; the same license that infamously got Facebook under fire due to abuse of its contributors' patents. It has since been listed under "Category X" in the ASF 3rd Party License Policy, meaning the previous license made "flathill" incompatible with the Apache 2.0 license.
 
