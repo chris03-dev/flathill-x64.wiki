@@ -12,5 +12,5 @@
 
 ### About
 - [`flat.cpp`](https://github.com/chris03-dev/flathill-x64/wiki/About:-flat.cpp)
-- About `linemod.cpp`
-- About `compile-[win/nix].*`
+- `linemod.cpp`
+- `compile-[win/nix].*`
