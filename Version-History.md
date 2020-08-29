@@ -14,27 +14,31 @@ Added inline assembly support, and many improvements and bugfixes.
     - Inline assembly starts with `:`, ends with `;`
 
 ### Improvements
-- flat.cpp: Improved structure of if statements in source code
-- flat.cpp: Changed insertion of `xor rdx, rdx` to `xor edx, edx` only when function is first detected in line
-- flat.cpp: Removed insertion of `xor rax, rax` before `lexereq` call in arithmetic parsing
-- flat.cpp: `fstr`, `fnstr` are now vectors instead of lists
-- linemod.h: added new enum `vartype` in source (used to make switch case statements involving types)
-- linemod.h: added new function `findnoqs` (variation of `findnoq`, used in cases where substrings have multiple instances)
-- linemod.cpp: Insert `xor eax, eax` only when the first token represents a variable, or when using a dereferenced variable
-- linemod.cpp: `nextword` function no longer identifies colons and semicolons as whitespace; as a result...
-- linemod.cpp: improved parsing inside function call
-- linemod.cpp: string used in `lexereq` now automatically excludes semicolons
+- With `flat.cpp`:
+    -Improved structure of if statements in source code
+    - Changed insertion of `xor rdx, rdx` to `xor edx, edx` only when function is first detected in line
+    - Removed insertion of `xor rax, rax` before `lexereq` call in arithmetic parsing
+    - `fstr`, `fnstr` are now vectors instead of lists
+- With `linemod.h`: 
+    - Added new enum `vartype` in source (used to make switch case statements involving types)
+    - Added new function `findnoqs` (variation of `findnoq`, used in cases where substrings have multiple instances)
+- With `linemod.cpp`: 
+    - Insert `xor eax, eax` only when the first token represents a variable, or when using a dereferenced variable
+    - `nextword` function no longer identifies colons and semicolons as whitespace; as a result...
+    - Improved parsing inside function call
+    - String used in `lexereq` now automatically excludes semicolons
 
 ### Bugfixes
-- linemod.cpp: `nextword` function now stops when index n reaches the size of the string
-- linemod.cpp: `isnumeric` function now correctly identifies non-hex/binary numbers with more than 2 digits
-- linemod.cpp: `isnumeric` function now correctly identifies numbers with negative values
-- linemod.cpp: rvalue no longer rejects argument values of a function
-- linemod.cpp: lvalue `rax` register is no longer overwritten by rvalue `rax` register when using rvalue parenthesized equations
-- linemod.cpp: lvalue `rax` register is reset to 0 when `lexereq` performs a recursion
-- linemod.cpp: `mul` and `div` operations now uses `rbx` registers to avoid logical errors
-- linemod.cpp: `reg_ax` register no longer has empty values for pointer types
-- flat.cpp: function call without lvalue empty parameters now works
+- `flat.cpp`: function call without lvalue empty parameters now works
+- With `linemod.cpp`: 
+    - `nextword` function now stops when index n reaches the size of the string
+    - `isnumeric` function now correctly identifies non-hex/binary numbers with more than 2 digits
+    - `isnumeric` function now correctly identifies numbers with negative values
+    - rvalue no longer rejects argument values of a function
+    - lvalue `rax` register is no longer overwritten by rvalue `rax` register when using rvalue parenthesized equations
+    - lvalue `rax` register is reset to 0 when `lexereq` performs a recursion
+    - `mul` and `div` operations now uses `rbx` registers to avoid logical errors
+    - `reg_ax` register no longer has empty values for pointer types
 
 ## v0.3.0-alpha
 Added support for functions, parameters, return value, pointer types, referencing, dereferencing, bitwise operators
