@@ -1,15 +1,15 @@
 ## Requirements
 - An x86-64 computer, running Windows or Linux.
+- A flathill binary format, obtainable by:
+    - Download from the [releases](https://github.com/chris03-dev/flathill-x64/releases/) provided.
+    - Output by [building the software from source](https://github.com/chris03-dev/flathill-x64/wiki/How-To:-Build-flathill).
 
 ## Steps
-1. Obtain the binary format:
-    - In a download from the [releases](https://github.com/chris03-dev/flathill-x64/releases/) provided.
-    - As an output from [building the software from source](https://github.com/chris03-dev/flathill-x64/wiki/How-To:-Build-flathill).
-2. (Only in Windows) Create a folder called `C:/Program Files/flat`.
-3. Move the binary format to:
+1. (Only in Windows) Create a folder called `C:/Program Files/flat`.
+2. Move the binary format to:
     - Windows: `C:/Program Files/flat`.
     - Linux: `$HOME/usr/bin`.
-4. Add the environmental variable necessary for the binary format to be called anywhere:
+3. Add the environmental variable necessary for the binary format to be called anywhere:
     - If running in a text-based interface:
         - Windows:
             1. Run Command Prompt/Windows PowerShell as an administrator.
