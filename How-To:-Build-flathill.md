@@ -13,7 +13,7 @@
             - Command Prompt:     `win-compile.bat`
             - Windows PowerShell: `.\win-compile.bat`
         - Linux:   Run the command `bash nix-compile.sh`.
-    - If running in GUI:
+    - If running in a graphical interface:
         - Windows: Double click the file `win-compile.bat`.
         - Linux:   Double click the file `nix-compile.sh`.
 
