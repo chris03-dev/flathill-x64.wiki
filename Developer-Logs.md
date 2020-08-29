@@ -1,5 +1,10 @@
+## August 29, 2020
+v0.3.1-alpha has just been released.
+
+This version includes support for inline assembly. Also some improvements and bugfixes, but that's about it.
+
 ## August 20, 2020
-v0.3.0-alpha has just been released. (Yes, I was a bit late to announce)
+v0.3.0-alpha has just been released. (Yes, I was a bit late to announce since I released it on August 17)
 
 This version includes support for functions, pointers (`ptr8`, `ptr16`, `ptr32`, `ptr64`), referencing (`@var`), dereferencing (`$var`), bitwise operators (`|`, `&`, `!`, `\`) in arithmetic parsing, and some more error checking (`-Wall`) on both Windows and *nix scripts when building the compiler's binary format. `isnumeric` function now properly identifies hex values as valid numbers.
 
