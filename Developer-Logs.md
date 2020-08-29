@@ -1,6 +1,4 @@
-A semi-formal place for repository/code changes. Use it as your notifications, if you will.
-
----
+A semi-formal place for repository/code changes. Use it as the place to look for important updates, if you will.
 
 ## August 29, 2020
 v0.3.1-alpha has just been released.
