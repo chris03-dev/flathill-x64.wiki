@@ -8,7 +8,7 @@ All source code since `v0.3.0-alpha` will be under the Universal Permissive Lice
 Added inline assembly support, and many improvements and bugfixes.
 
 ### Features
-- flat.cpp: Added inline assembly support through reserved keywords `lang asm:`; nested code is direct input (no tokenization or parsing)
+- `flat.cpp`: Added inline assembly support through reserved keywords `lang asm:`; nested code is direct input (no tokenization or parsing)
     - If global, assembly will be inserted in the .data section
     - If inside function, assembly will be inserted in the .text section
     - Inline assembly starts with `:`, ends with `;`
