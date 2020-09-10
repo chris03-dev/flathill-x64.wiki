@@ -11,3 +11,27 @@ In a nutshell, the code performs the following operations:
 4. Call the assembler to convert the output file to an executable binary.
 
 Each operation will be explained in detail below...
+
+- Startup
+- Preprocessor loop (Read all Lines)
+	- Read line
+	- Remove comments on line
+	- Insert line to vector list
+
+- Parsing preparations
+	- Variable lists (Compiler Data)
+	- Vartype enum
+
+- Parsing loop (Convert lines to data for assembly code)
+	- Assembly flag
+	- Other
+		- Global variable declaration
+		- Function declaration
+			- Stack variable declaration
+		- Function call
+		- Arithmetic parsing
+		- Reserved keywords
+- Assembly file creation
+	- Assembly data section
+	- Assembly text section
+- End
