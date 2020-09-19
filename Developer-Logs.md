@@ -1,9 +1,18 @@
 A semi-formal place for repository/code changes. Use it as the place to look for important updates, if you will.
 
+##September 19, 2020
+v0.4.0-alpha has just been released.
+
+This version includes support for variable arrays (e.g. `d16 10 var`, `d32 2 50 var`), multiple inline variable declaration (e.g. `d32 10 a, b = 20`), explicitly dynamic/static function calls, and explicit size-based dereference prefixes (`$b`, `$w`, `$d`, `$q`).
+
+It should be made clear that existing `.flat` code that targeted any of the previous versions should be modified for compatibility for this and future versions, since the changes in favor of explicitness in functions and dereference prefixes **will** break functionality of code designed for previous versions of flathill. 
+
+If using, for example, `$func[]` in code for compilation with previous versions of flathill, change it immediately to `@func[]`, as the function calls are more defined in this release, such that `@func` translates to `call func` in assembly, which is a static-linked/direct function call, while `$func[]` stands for `call [func]`, a dynamic-linked function call. As for the use of pointers, variables with the dereference (`$`) prefix should be changed to one of these four prefixes -- `$b`, `$w`, `$d`, `$q` -- depending on the preferred type for the resulting value of the reference, and `ptrxx` types should just be changed to the `d64` type since there is no need for such types, and the functionality of resizing in the end of a dereference recursion has been transferred to the prefixes themselves.
+
 ## August 29, 2020
 v0.3.1-alpha has just been released.
 
-This version includes support for inline assembly. Also some improvements and bugfixes, but that's about it.
+This version includes support for inline assembly (`lang asm: <asm code>;`). Also some improvements and bugfixes, but that's about it.
 
 ## August 20, 2020
 v0.3.0-alpha has just been released. (Yes, I was a bit late to announce since I released it on August 17)
