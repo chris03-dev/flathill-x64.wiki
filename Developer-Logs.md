@@ -9,7 +9,7 @@ It should be made clear that existing `.flat` code that targeted any of the prev
 
 If using, for example, `$func[]` in code for compilation with previous versions of flathill, change it immediately to `@func[]`, as the function calls are more defined in this release, such that `@func` translates to `call func` in assembly, which is a static-linked/direct function call, while `$func[]` stands for `call [func]`, a dynamic-linked function call. As for the use of pointers, variables with the dereference (`$`) prefix should be changed to one of these four prefixes -- `$b`, `$w`, `$d`, `$q` -- depending on the preferred type for the resulting value of the reference, and `ptrxx` types should just be changed to the `d64` type since there is no need for such types, and the functionality of resizing in the end of a dereference recursion has been transferred to the prefixes themselves.
 
-A change in license for this software is now again considered, this time leaning more towards a more protective license. This is in order to make free all changes to this software, as well as to protect this software from unfair derivation by companies without the need to pay any fees for the developer.
+A change in license for this software is now again considered, this time leaning more towards a more protective license. This is in order to make free all changes to this software, as well as to protect this software from unfair proprietarization and derivation by companies without the need to pay any fees for the developer.
 
 ## August 29, 2020
 v0.3.1-alpha has just been released.
