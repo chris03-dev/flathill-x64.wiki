@@ -1,4 +1,4 @@
-**Note: The source code structure is not yet fully documented. A flowchart will be provided when it is done.**
+**Note: The source code structure is not yet fully documented. A table of contents will be provided when it is done.**
 
 ---
 
