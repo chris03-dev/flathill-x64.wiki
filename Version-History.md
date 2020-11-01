@@ -4,6 +4,60 @@ All source code until `v0.2.1-alpha` are licensed under the BSD 2-Clause Patent 
 
 All source code since `v0.3.0-alpha` will be under the Universal Permissive License, version 1.0.
 
+## v0.4.1-alpha
+### Features
+- Added task (AKA build) support for Visual Studio Code (see `/.vscode` Folder)
+- Added Workspace and .flat file theme support for Notepad++ (see `/.npp` Folder)
+- Build scripts are now located on the new `/scr` folder
+- Added support for character as numbers
+- Added support for binary numbers (prefix `0b`)
+- Added support for string constants
+- Added support for float numbers
+
+### Improvements
+- lexer function now supports string constants
+- Array size declaration now supports hex and binary numbers
+
+### Bugfixes
+- Re-included `push rax` to parsing parenthesis in assembly output
+- Assembly format changed from `PE64 GUI` to `PE64 console` so text appears on console (past tests were made with Notepad++)
+- Build scripts now create the `bin/` directory (if not already existing) where the binary output should be located
+- File input argument should now work when using Windows Powershell, with the inclusion of `./` in the beginning of the argument
+
+### Notes
+- How-to-build flathill tutorial may be changed soon after this release.
+
+## v0.4.0-alpha
+Added support for arrays, multiple inline variable declaration, dynamic/static function calls, and explicit dereferencing.
+
+### Features
+- `flat.cpp`/`linemod.cpp`: Function call is more explicit (`@func` if using a static call, `$func` if using a dynamic call)
+With `flat.cpp`:
+- Global variable declaration with value definition is now supported
+- Variable array declaration is now supported (e.g. `d16 10 var`, `d32 2 50 var`)
+- Dereference prefix now requires explicit type resizing (`$b`, `$w`, `$d`, `$q`, as in `$w.var` or in cases of recursive dereferencing, `$$w.var`)
+- Multiple inline variable declaration is now supported (e.g. `d32 10 a, b = 20`)
+
+### Improvements
+- `linemod.cpp`/flat.cpp: stack scope prefix now hidden inside compiler; `lexereq` modified to support this behavior
+With `flat.cpp`: 
+- Stack variables are now easier to access in assembly language (i.e. just use the stack names directly)
+- Stack variables now declared directly below the function for easier readability in assembly output file
+- Moved major variables (file streams, vectors, string streams) to global scope
+- Stack variable declaration uses `equ` instead of `define` in assembly code
+- Inline assembly block now uses code directly after the "lang asm:" header 
+
+### Bugfixes
+With `linemod.cpp`: 
+- `lexereq` function now works with multiplication and division of non-numeric rvalue
+- `lexereq` function now works with prefixed rvalue located at the end of parenthesis
+- `lexereq` function now works with rvalue with reference prefix
+- `isnumeric` function now properly identifies negative numbers with 2+ digits
+
+### Notes
+- Pointer types (ptr8, ptr16, ptr32, ptr64) are no longer supported
+- Reference equals (@=, $=) are no longer supported
+
 ## v0.3.1-alpha
 Added inline assembly support, and many improvements and bugfixes.
 
