@@ -95,7 +95,7 @@ Added inline assembly support, and many improvements and bugfixes.
     - `reg_ax` register no longer has empty values for pointer types
 
 ## v0.3.0-alpha
-Added support for functions, parameters, return value, pointer types, referencing, dereferencing, bitwise operators
+Added support for functions, parameters, return value, pointer types, referencing, dereferencing, and bitwise operators.
 
 ### Features
 - `linemod.cpp`/`flat.cpp:` pointer types (i.e. `ptr8`, `ptr16`, `ptr32`, `ptr64`) now supported; use it for storing memory addresses
