@@ -1,5 +1,12 @@
 A semi-formal place for repository/code changes. Use it as the place to look for important updates, if you will.
 
+## October 31, 2020
+v0.5.0-alpha has just been released.
+
+This version includes support for binary numbers, floats, characters, and string constants. Building and/or modifying the flathill executable is now easier, with a dedicated folder for build scripts, and support for Notepad++ and Visual Studio code. 
+
+Speaking of build scripts, the `bin/` folder is now automatically created upon running any of them.
+
 ## September 19, 2020
 v0.4.0-alpha has just been released.
 
