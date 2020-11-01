@@ -4,7 +4,7 @@ All source code until `v0.2.1-alpha` are licensed under the BSD 2-Clause Patent 
 
 All source code since `v0.3.0-alpha` will be under the Universal Permissive License, version 1.0.
 
-## v0.4.1-alpha
+## v0.5.0-alpha
 ### Features
 - Added task (AKA build) support for Visual Studio Code (see `/.vscode` Folder)
 - Added Workspace and .flat file theme support for Notepad++ (see `/.npp` Folder)
