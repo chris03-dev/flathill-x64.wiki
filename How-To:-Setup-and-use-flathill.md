@@ -30,7 +30,7 @@
             3. Under "System Variables", select "Path" from the list, then select the "Edit..." button.
             4. Select the "New" button.
             5. Insert `C:/Program Files/flat` to the text field.
-            6. Exit the program. The changes shall be applied starting in the next run for relevant executables.
+            6. Exit the program. The changes shall be applied starting in the next run for executables using the flathill application.
         - Linux:
             1. Open `~/.bashrc` using the text editor of choice
             2. Insert `export PATH=$PATH:</usr/bin/flat.elf>` to `.bashrc`.
