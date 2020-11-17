@@ -21,7 +21,7 @@
             2. Open `~/.bashrc` using `nano .bashrc`.
             3. Insert `export PATH=$PATH:</usr/bin/flat.elf>` to `.bashrc`.
 
-               Note: If binary is obtained through direct download in releases, use the full name of the binary instead.
+               **Note: If binary is obtained through a download in releases, use the full name of the binary instead.**
             4. Save the contents of `.bashrc`, then exit nano.
     - If running in a graphical interface:
         - Windows: 
@@ -35,6 +35,6 @@
             1. Open `~/.bashrc` using the text editor of choice
             2. Insert `export PATH=$PATH:</usr/bin/flat.elf>` to `.bashrc`.
 
-               **Note: If binary is obtained through direct download in releases, use the full name of the binary instead.**
+               **Note: If binary is obtained through a download in releases, use the full name of the binary instead.**
             3. Save the contents of `.bashrc`, then exit.
             4. Restart your computer. The changes shall be applied starting in the next session.
