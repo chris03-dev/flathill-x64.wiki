@@ -1,16 +1,16 @@
 A semi-formal place for repository/code changes. Use it as the place to look for important updates, if you will.
 
-## November 17, 2020
+### November 17, 2020
 A transition from `C++ 11` to `C99` will be reflected on the source code starting on the next release. A change in license to `MPL-2.0` is also considered, though not yet final.
 
-## October 31, 2020
+### October 31, 2020
 v0.5.0-alpha has just been released.
 
 This version includes support for binary numbers, floats, characters, and string constants. Building and/or modifying the flathill executable is now easier, with a dedicated folder for build scripts, and support for Notepad++ and Visual Studio code. 
 
 Speaking of build scripts, the `bin/` folder is now automatically created upon running any of the scripts, so there is no longer a need to manually create a `bin/` directory on your own. All scripts are now found on the `scr/` folder.
 
-## September 19, 2020
+### September 19, 2020
 v0.4.0-alpha has just been released.
 
 This version includes support for variable arrays (e.g. `d16 10 var`, `d32 2 50 var`), multiple inline variable declaration (e.g. `d32 10 a, b = 20`), explicitly dynamic/static function calls, and explicit size-based dereference prefixes (`$b`, `$w`, `$d`, `$q`).
@@ -21,28 +21,28 @@ If using, for example, `$func[]` in code for compilation with previous versions 
 
 A change in license for this software is now again considered, this time leaning more towards a more protective license. This is in order to make free all changes to this software, as well as to protect this software from unfair proprietarization and derivation by companies without the need to pay any fees for the developer.
 
-## August 29, 2020
+### August 29, 2020
 v0.3.1-alpha has just been released.
 
 This version includes support for inline assembly (`lang asm: <asm code>;`). Also some improvements and bugfixes, but that's about it.
 
-## August 20, 2020
+### August 20, 2020
 v0.3.0-alpha has just been released. (Yes, I was a bit late to announce since I released it on August 17)
 
 This version includes support for functions, pointers (`ptr8`, `ptr16`, `ptr32`, `ptr64`), referencing (`@var`), dereferencing (`$var`), bitwise operators (`|`, `&`, `!`, `\`) in arithmetic parsing, and some more error checking (`-Wall`) on both Windows and *nix scripts when building the compiler's binary format. `isnumeric` function now properly identifies hex values as valid numbers.
 
 
-## August 10, 2020
+### August 10, 2020
 The license used in the prior source code was word-for-word the same software license used by Facebook for their React software; the same license that infamously got Facebook under fire due to abuse of its contributors' patents. It has since been listed under "Category X" in the ASF 3rd Party License Policy, meaning the previous license made "flathill" incompatible with the Apache 2.0 license.
 
 Fortunately, the current repository is now under the Universal Permissive License, version 1.0. It provides the same copyright and patent grants to use and modify the software, and it is listed under "Category A" in the ASF 3rd Party License Policy. It is now recommended to acquire the source code directly from the repository, and releases starting from `v0.3.0-alpha`.
 
-## August 9, 2020
+### August 9, 2020
 v0.2.0-alpha has just been released.
 
 Parentheses support in arithmetic parsing mainly accompanies the release of this version. There are also some design changes in the source code, as well as a few bug fixes.
 
-## August 7, 2020
+### August 7, 2020
 
 v0.1.2-alpha has just been released.
 
@@ -52,4 +52,4 @@ Thus, software development for the project, for the next few days was performed 
 
 Thankfully, since then, I was able to easily pull my file changes to the remote repository. By then, it could be named v0.1.1-alpha, but I decided to hold it off (for some reason), until I could create a function that could find substrings outside quotes. Now it's become v0.1.2-alpha.
 
-Thankfully, my computer still has the v0.1.1-alpha source code (before GitHub Desktop), so its respective binary could be released together with the v0.1.2-alpha. Unfortunately, it's not the case for v01.1.0-alpha.
+Thankfully, my computer still has the v0.1.1-alpha source code (before GitHub Desktop), so its respective binary could be released together with the v0.1.2-alpha. Unfortunately, this is not the case for v01.1.0-alpha.
