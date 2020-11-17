@@ -17,4 +17,4 @@
         - Windows: Double click the file `win-compile.bat`.
         - Linux:   Double click the file `nix-compile.sh`.
 
-Now, you may retrieve the binary format from `/dev/flat-<version>/bin/`.
+Now, you may retrieve the binary executable from `/dev/flat-<version>/bin/`.
